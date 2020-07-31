@@ -1,9 +1,9 @@
 # Greetings
 
 ## Greeting someone
-- 07:00-12:00 - Goedendag. Goedemorgen
-- 12:00-19:00 - Goedendag. Goedemiddag
-- 19:00-22:00 - Goedenavond
+- 07:00-12:00 - **Goedendag. Goedemorgen**
+- 12:00-19:00 - **Goedendag. Goedemiddag**
+- 19:00-22:00 - **Goedenavond**
 
 ## When meeting
 - **Hallo!**
