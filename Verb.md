@@ -1,13 +1,13 @@
 
 <table>
-  <th>
-    <td>Verb</td>
-    <td>Verb translate EN/RU</td>
-    <td>Ik / I / Я</td>
-    <td>Je / You / Ты <br> U / You / Вы (ув.ф)</td>
-    <td>Hij / He / Он <br> Zij / She / Она <br> Het / It / Оно </td>
-    <td>Wij / We / Мы <br> Jullie / You / Вы <br> Zij / They / Они </td>
-  </th>
+  <tr>
+    <th>Verb</th>
+    <th>Verb translate EN/RU</th>
+    <th>Ik / I / Я</th>
+    <th>Je / You / Ты <br> U / You / Вы (ув.ф)</th>
+    <th>Hij / He / Он <br> Zij / She / Она <br> Het / It / Оно </th>
+    <th>Wij / We / Мы <br> Jullie / You / Вы <br> Zij / They / Они </th>
+  </tr>
   <tr>
     <td></td>
     <td>doen</td>
