@@ -1,14 +1,14 @@
 # Zich voorstellen / Introducing yourself
 
-## voornaam + achternaam
+## voornaam + achternaam `formal` `informal`
 - Paolo Sanseverino
 - **Mijn naam is** Paolo Sanseverino
 - **Ik ben** Paolo Sanseverino
 
-## voornaam
+## voornaam `informal`
 - **Ik heet** Paolo
 - **Ik ben** Paolo
 
-## achternaam
+## achternaam `formal`
 - Sanseverino
 - **Mijn naam is** Sanseverino
