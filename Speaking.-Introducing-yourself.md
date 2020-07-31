@@ -1,14 +1,24 @@
 # Zich voorstellen / Introducing yourself
 
-## voornaam + achternaam `formal` `informal`
+## Part I
+### voornaam + achternaam `formal` `informal`
 - Paolo Sanseverino
 - **Mijn naam is** Paolo Sanseverino
 - **Ik ben** Paolo Sanseverino
 
-## voornaam `informal`
+### voornaam `informal`
 - **Ik heet** Paolo
 - **Ik ben** Paolo
 
-## achternaam `formal`
+### achternaam `formal`
 - Sanseverino
 - **Mijn naam is** Sanseverino
+
+## Part II
+- **Ik ben** Peter Maas. / **Mijn naam is** Maas
+- **Ik kom** uit Gent
+- **Ik ben in** Gent geboren
+- **Ik woon in** Leuven
+- **In ben** ingenieur / student / winkelier / getrouwd / gescheiden / de moeder van / de vriend van..
+- **Ik werk** in Brussel / **bij** een firma..
+- **Ik studeer** economie / **in** Leuven..
