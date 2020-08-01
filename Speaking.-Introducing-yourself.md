@@ -22,3 +22,22 @@
 - **In ben** ingenieur / student / winkelier / getrouwd / gescheiden / de moeder van / de vriend van..
 - **Ik werk** in Brussel / **bij** een firma..
 - **Ik studeer** economie / **in** Leuven..
+
+## Part III
+### introducing yourself
+- **Mag ik mij voorstellen?** `formal`
+- **Aangenaam**
+
+### introducing someone
+- Dit is Paolo `informal`
+- **Dag** Paolo. Ik ben Lisa
+
+***
+
+- **Dit is** meneer Devries `formal`
+- **Aangenaam**
+
+***
+
+- **Mag ik (u) voorstellen?** Meneer Devries `formal`
+- **Aangenaam**
